@@ -169,7 +169,7 @@ jupyter notebook "BA task-2 predicting customer buying behaviour/BA_Task2_Predic
 
 - 📊 **Model performance snapshot** — ROC-AUC 79.02% (5-fold CV), Recall 68.18%, Precision 32.58%, vs. a 15.00% baseline positive rate
 
-  ![Booking Completion](<BA task-2 predicting customer buying behaviour/results/booking completion.png>)
+  ![Booking Completion](<visualization/booking completion.png>)
 
 - 📶 **Top predictive variables** (feature importance, Random Forest):
 
@@ -183,13 +183,13 @@ jupyter notebook "BA task-2 predicting customer buying behaviour/BA_Task2_Predic
   | 6 | Flight day | 13 | In-flight meals |
   | 7 | Flight duration | 14 | Preferred seat / Extra baggage |
 
-  ![Top Feature](<BA task-2 predicting customer buying behaviour/results/top feature.png>)
+  ![Top Feature](<Visualization/top features.png>)
 
 - 🧩 **Confusion matrix and CV-fold comparison charts:**
 
-  ![Cross Validation Fold Score](<BA task-2 predicting customer buying behaviour/results/Cross validation fold score.png>)
+  ![Cross Validation Fold Score](<Visualization/CV fold score.png>)
 
-  ![Confusion Matrix Threshold of 0.20](<BA task-2 predicting customer buying behaviour/results/confusion matrix thresold of 0.20.png>)
+  ![Confusion Matrix Threshold of 0.20](<Visualization/confusion matrix thresold 0.2.png>)
 
 **Business recommendations (from the infographic):**
 1. **Target customers at the right time** — bookings within 30 days convert at 16.45% vs. 14.18% otherwise; retarget customers past the 30-day mark
