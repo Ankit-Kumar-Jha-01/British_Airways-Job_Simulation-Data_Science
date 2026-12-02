@@ -168,35 +168,6 @@ jupyter notebook "BA task-2 predicting customer buying behaviour/BA_Task2_Predic
 **Task 2 summary infographic:** [`BA_Task2_PredictingCustomerBuyingBehaviour.pdf`](<BA task-2 predicting customer buying behaviour/BA_Task2_PredictingCustomerBuyingBehaviour.pdf>) — a one-page results summary exported from the notebook, containing:
 
 - 📊 **Model performance snapshot** — ROC-AUC 79.02% (5-fold CV), Recall 68.18%, Precision 32.58%, vs. a 15.00% baseline positive rate
-- 📶 **Top predictive variables** (feature importance, Random Forest):
-
-  | Rank | Feature | Rank | Feature |
-  |---|---|---|---|
-  | 1 | Route | 8 | Number of passengers |
-  | 2 | Purchase lead | 9 | Total extras |
-  | 3 | Flight hour | 10 | Early morning flight |
-  | 4 | Length of stay | 11 | Booked within 30 days |
-  | 5 | Booking origin | 12 | Weekend flight |
-  | 6 | Flight day | 13 | In-flight meals |
-  | 7 | Flight duration | 14 | Preferred seat / Extra baggage |
-
-- 🧩 Confusion matrix and CV-fold comparison charts (generated in the notebook)
-
-**Business recommendations (from the infographic):**
-1. **Target customers at the right time** — bookings within 30 days convert at 16.45% vs. 14.18% otherwise; retarget customers past the 30-day mark
-2. **Use ancillary interest as an engagement signal** — booking rate rises from 10.67% (no extras selected) to 18.60% (all three extras selected)
-3. **Personalise campaigns by market and route** — route and booking origin are top-5 predictive features, suggesting market/route-specific campaigns over a single global message
-
-*(If you export the individual charts as images into a `results/` folder, I can embed them directly the same way as the other two projects — for now this links to the full PDF summary.)*
-
----
-
-
-## 📈 Visualization
-
-**Task 2 summary infographic:** [`BA_Task2_PredictingCustomerBuyingBehaviour.pdf`](<BA task-2 predicting customer buying behaviour/BA_Task2_PredictingCustomerBuyingBehaviour.pdf>) — a one-page results summary exported from the notebook, containing:
-
-- 📊 **Model performance snapshot** — ROC-AUC 79.02% (5-fold CV), Recall 68.18%, Precision 32.58%, vs. a 15.00% baseline positive rate
 
   ![Booking Completion](<BA task-2 predicting customer buying behaviour/results/booking completion.png>)
 
@@ -212,6 +183,8 @@ jupyter notebook "BA task-2 predicting customer buying behaviour/BA_Task2_Predic
   | 6 | Flight day | 13 | In-flight meals |
   | 7 | Flight duration | 14 | Preferred seat / Extra baggage |
 
+  ![Top Feature](<BA task-2 predicting customer buying behaviour/results/top feature.png>)
+
 - 🧩 **Confusion matrix and CV-fold comparison charts:**
 
   ![Cross Validation Fold Score](<BA task-2 predicting customer buying behaviour/results/Cross validation fold score.png>)
@@ -224,7 +197,6 @@ jupyter notebook "BA task-2 predicting customer buying behaviour/BA_Task2_Predic
 3. **Personalise campaigns by market and route** — route and booking origin are top-5 predictive features, suggesting market/route-specific campaigns over a single global message
 
 ---
-
 
 ## 🧰 Technology Used
 
