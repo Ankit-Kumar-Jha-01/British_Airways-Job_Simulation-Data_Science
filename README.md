@@ -165,36 +165,83 @@ jupyter notebook "BA task-2 predicting customer buying behaviour/BA_Task2_Predic
 
 ## 📈 Visualization
 
-**Task 2 summary infographic:** [`BA_Task2_PredictingCustomerBuyingBehaviour.pdf`](<BA task-2 predicting customer buying behaviour/BA_Task2_PredictingCustomerBuyingBehaviour.pdf>) — a one-page results summary exported from the notebook, containing:
+> 📄 **One-Page Summary Infographic:** [`BA_Task2_PredictingCustomerBuyingBehaviour.pdf`](<BA task-2 predicting customer buying behaviour/BA_Task2_PredictingCustomerBuyingBehaviour.pdf>) — *Click any chart below to inspect it in full resolution.*
 
-- 📊 **Model performance snapshot** — ROC-AUC 79.02% (5-fold CV), Recall 68.18%, Precision 32.58%, vs. a 15.00% baseline positive rate
+### 📊 Model Performance & Validation Grid
 
-  ![Booking Completion](<Visualization/booking completion.png>)
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="Visualization/booking%20completion.png">
+        <img src="Visualization/booking%20completion.png" alt="Booking Completion" width="100%" />
+      </a>
+      <br />
+      <sub><b>1. Target Class Distribution</b><br />15.00% baseline booking rate</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="Visualization/CV%20fold%20score.png">
+        <img src="Visualization/CV%20fold%20score.png" alt="Cross Validation Fold Score" width="100%" />
+      </a>
+      <br />
+      <sub><b>2. 5-Fold Cross-Validation</b><br />Mean ROC-AUC: <b>79.02%</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="Visualization/confusion%20matrix%20thresold%200.2.png">
+        <img src="Visualization/confusion%20matrix%20thresold%200.2.png" alt="Confusion Matrix Threshold 0.20" width="100%" />
+      </a>
+      <br />
+      <sub><b>3. Confusion Matrix (Threshold 0.20)</b><br />Recall: <b>68.18%</b> | Precision: <b>32.58%</b></sub>
+    </td>
+  </tr>
+</table>
 
-- 📶 **Top predictive variables** (feature importance, Random Forest):
+---
 
-  | Rank | Feature | Rank | Feature |
-  |---|---|---|---|
-  | 1 | Route | 8 | Number of passengers |
-  | 2 | Purchase lead | 9 | Total extras |
-  | 3 | Flight hour | 10 | Early morning flight |
-  | 4 | Length of stay | 11 | Booked within 30 days |
-  | 5 | Booking origin | 12 | Weekend flight |
-  | 6 | Flight day | 13 | In-flight meals |
-  | 7 | Flight duration | 14 | Preferred seat / Extra baggage |
+### 📶 Feature Importance Analysis
 
-  ![Top Feature](<Visualization/top features.png>)
+<table>
+  <tr>
+    <td width="55%" align="center" valign="middle">
+      <a href="Visualization/top%20features.png">
+        <img src="Visualization/top%20features.png" alt="Top Predictive Features" width="100%" />
+      </a>
+      <br />
+      <sub><b>Random Forest Feature Importance</b> (Click to enlarge)</sub>
+    </td>
+    <td width="45%" valign="top">
+      <b>Top 14 Predictive Variables</b>
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Feature</th>
+            <th>#</th>
+            <th>Feature</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Route</td><td>8</td><td>Passengers</td></tr>
+          <tr><td>2</td><td>Purchase lead</td><td>9</td><td>Total extras</td></tr>
+          <tr><td>3</td><td>Flight hour</td><td>10</td><td>Early morning</td></tr>
+          <tr><td>4</td><td>Length of stay</td><td>11</td><td>Booked ≤30d</td></tr>
+          <tr><td>5</td><td>Booking origin</td><td>12</td><td>Weekend flight</td></tr>
+          <tr><td>6</td><td>Flight day</td><td>13</td><td>In-flight meals</td></tr>
+          <tr><td>7</td><td>Flight duration</td><td>14</td><td>Seat / Baggage</td></tr>
+        </tbody>
+      </table>
+    </td>
+  </tr>
+</table>
 
-- 🧩 **Confusion matrix and CV-fold comparison charts:**
+<details>
+<summary><b>💡 Click to view Key Business Recommendations</b></summary>
+<br />
 
-  ![Cross Validation Fold Score](<Visualization/CV fold score.png>)
+1. **Target customers at the right time** — Bookings within 30 days convert at **16.45%** vs. **14.18%** otherwise; retarget customers past the 30-day mark.
+2. **Use ancillary interest as an engagement signal** — Booking rate rises from **10.67%** (no extras selected) to **18.60%** (all three extras selected).
+3. **Personalise campaigns by market and route** — `Route` and `Booking origin` are top-5 predictive features, suggesting market/route-specific campaigns over a single global message.
 
-  ![Confusion Matrix Threshold of 0.20](<Visualization/confusion matrix thresold 0.2.png>)
-
-**Business recommendations (from the infographic):**
-1. **Target customers at the right time** — bookings within 30 days convert at 16.45% vs. 14.18% otherwise; retarget customers past the 30-day mark
-2. **Use ancillary interest as an engagement signal** — booking rate rises from 10.67% (no extras selected) to 18.60% (all three extras selected)
-3. **Personalise campaigns by market and route** — route and booking origin are top-5 predictive features, suggesting market/route-specific campaigns over a single global message
+</details>
 
 ---
 
