@@ -169,7 +169,7 @@ jupyter notebook "BA task-2 predicting customer buying behaviour/BA_Task2_Predic
 
 - 📊 **Model performance snapshot** — ROC-AUC 79.02% (5-fold CV), Recall 68.18%, Precision 32.58%, vs. a 15.00% baseline positive rate
 
-  ![Booking Completion](<visualization/booking completion.png>)
+  ![Booking Completion](<Visualization/booking completion.png>)
 
 - 📶 **Top predictive variables** (feature importance, Random Forest):
 
